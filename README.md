@@ -1,18 +1,25 @@
-## Getting Started
+# Banking Program
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A simple console-based banking simulator written in Java, built while learning the language.
 
-## Folder Structure
+## What it does
+Presents a menu where the user can:
+1. Show current balance
+2. Deposit money
+3. Withdraw money
+4. Exit
 
-The workspace contains two folders by default, where:
+Deposits and withdrawals are validated — you can't deposit or withdraw
+a negative amount, and you can't withdraw more than your current balance.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## What I learned
+- Using `switch` statements for menu-driven programs
+- Writing methods that return values (`deposit()`, `withdraw()`)
+- Basic input validation
+- Using `while` loops to keep a program running until the user exits
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## How to run
+```bash
+javac App.java
+java App
+```
